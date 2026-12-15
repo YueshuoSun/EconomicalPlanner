@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1280 448" width="1280" height="448" role="img" aria-labelledby="name detail">
+<title id="name">EconomicalPlanner · Distance-sensitive path sampling</title>
+<desc id="detail">Illustration of the default path lattice. The first quarter uses ten layers of thirty candidate positions. The remaining distance uses fifteen layers of thirteen positions. An illustrative path passes two obstacles.</desc>
+<defs>
+  <linearGradient id="sky" x2="1" y2="0.5">
+    <stop stop-color="#081f2a"/><stop offset="0.62" stop-color="#0d192e"/><stop offset="1" stop-color="#101b33"/>
+  </linearGradient>
+  <linearGradient id="roadFill" x1="0" x2="1" y1="0" y2="0">
+    <stop stop-color="#173640"/><stop offset=".31" stop-color="#16414c"/><stop offset=".42" stop-color="#1b354d"/><stop offset="1" stop-color="#1c2b49"/>
+  </linearGradient>
+  <linearGradient id="carWhite" x2="0" y2="1">
+    <stop stop-color="#ffffff"/><stop offset=".6" stop-color="#e4f6fb"/><stop offset="1" stop-color="#9fc6d7"/>
+  </linearGradient>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#88adc9" stroke-opacity=".105" stroke-width="1"/></pattern>
+  <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+    <rect width="10" height="10" fill="#b9594f"/><path d="M0 0V10" stroke="#ff9e81" stroke-width="5"/>
+  </pattern>
+  <path id="road" d="M-10 271H276C385 271 495 245 621 210.5S841 150 966 150H1290" fill="none"/>
+  <g id="near" fill="#5bf2d4">
+  <circle cy="-72.5" r="2.05"/>
+  <circle cy="-67.5" r="2.05"/>
+  <circle cy="-62.5" r="2.05"/>
+  <circle cy="-57.5" r="2.05"/>
+  <circle cy="-52.5" r="2.05"/>
+  <circle cy="-47.5" r="2.05"/>
+  <circle cy="-42.5" r="2.05"/>
+  <circle cy="-37.5" r="2.05"/>
+  <circle cy="-32.5" r="2.05"/>
+  <circle cy="-27.5" r="2.05"/>
+  <circle cy="-22.5" r="2.05"/>
+  <circle cy="-17.5" r="2.05"/>
+  <circle cy="-12.5" r="2.05"/>
+  <circle cy="-7.5" r="2.05"/>
+  <circle cy="-2.5" r="2.05"/>
+  <circle cy="2.5" r="2.05"/>
+  <circle cy="7.5" r="2.05"/>
+  <circle cy="12.5" r="2.05"/>
+  <circle cy="17.5" r="2.05"/>
+  <circle cy="22.5" r="2.05"/>
+  <circle cy="27.5" r="2.05"/>
+  <circle cy="32.5" r="2.05"/>
+  <circle cy="37.5" r="2.05"/>
+  <circle cy="42.5" r="2.05"/>
+  <circle cy="47.5" r="2.05"/>
+  <circle cy="52.5" r="2.05"/>
+  <circle cy="57.5" r="2.05"/>
+  <circle cy="62.5" r="2.05"/>
+  <circle cy="67.5" r="2.05"/>
+  <circle cy="72.5" r="2.05"/>
+</g>
+  <g id="far" fill="#afc4ff">
+  <circle cy="-72.5" r="2.45"/>
+  <circle cy="-60.4" r="2.45"/>
+  <circle cy="-48.3" r="2.45"/>
+  <circle cy="-36.2" r="2.45"/>
+  <circle cy="-24.2" r="2.45"/>
+  <circle cy="-12.1" r="2.45"/>
+  <circle cy="0" r="2.45"/>
+  <circle cy="12.1" r="2.45"/>
+  <circle cy="24.2" r="2.45"/>
+  <circle cy="36.3" r="2.45"/>
+  <circle cy="48.3" r="2.45"/>
+  <circle cy="60.4" r="2.45"/>
+  <circle cy="72.5" r="2.45"/>
+</g>
+  <g id="block"><rect x="-32" y="-19" width="64" height="38" rx="4" fill="url(#hatch)" stroke="#ffb797" stroke-width="2.5"/></g>
+  <g id="ego">
+    <rect x="-53" y="-27" width="107" height="56" rx="18" fill="#041221" opacity=".65"/>
+    <path d="M-39-22Q-48-21-48-15V15Q-48 21-39 22L26 23Q47 22 49 14V-14Q47-22 26-23Z" fill="url(#carWhite)" stroke="#f8ffff" stroke-width="1.5"/>
+    <path d="M-33-16L-17-20H10L25-17Q30 0 25 17L10 20H-17L-33 16Q-36 0-33-16" fill="#132f43"/>
+    <path d="M-19-14Q-3-17 12-14Q17 0 12 14Q-3 17-19 14Q-23 0-19-14" fill="url(#carWhite)"/>
+    <path d="M15-13L23-14Q28 0 23 14L15 13Q19 0 15-13" fill="#386479"/>
+    <path d="M-43-13v-4h5M-43 13v4h5" stroke-linecap="round" fill="none" stroke="#ff715f" stroke-width="4"/>
+    <path d="M41-17l5 8M41 17l5-8" stroke-linecap="round" stroke="#5bf2d4" stroke-width="4"/>
+    <path d="M10-20L7-27M10 20L7 27" stroke-linecap="round" stroke-width="5" stroke="#d7eff6"/>
+  </g>
+  <path id="plan" d="M127 271C225 271 232 219 339 216S466 238 562 228S680 203 805 202S971 150 1070 150H1206"/>
+  <clipPath id="frame"><rect width="1280" height="448" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#frame)" font-family="Inter,Segoe UI,Arial,sans-serif">
+  <rect width="1280" height="448" fill="url(#sky)"/>
+  <rect width="1280" height="448" fill="url(#grid)"/>
+  <use xlink:href="#road" stroke="#293d53" stroke-width="223"/>
+  <use xlink:href="#road" stroke="#0a1a2a" stroke-width="217"/>
+  <use xlink:href="#road" stroke="#91b5c5" stroke-width="205"/>
+  <use xlink:href="#road" stroke="url(#roadFill)" stroke-width="201"/>
+  <use xlink:href="#road" stroke="#b6cee0" stroke-opacity=".39" stroke-width="2" stroke-dasharray="18 15"/>
+  <g opacity=".95">
+<use xlink:href="#near" transform="translate(168 271) rotate(0)"/>
+<use xlink:href="#near" transform="translate(195 271) rotate(0)"/>
+<use xlink:href="#near" transform="translate(222 271) rotate(0)"/>
+<use xlink:href="#near" transform="translate(249 271) rotate(0)"/>
+<use xlink:href="#near" transform="translate(276 271) rotate(0)"/>
+<use xlink:href="#near" transform="translate(304 270.5) rotate(-2)"/>
+<use xlink:href="#near" transform="translate(331 269.1) rotate(-3.9)"/>
+<use xlink:href="#near" transform="translate(358 266.8) rotate(-5.7)"/>
+<use xlink:href="#near" transform="translate(385 263.7) rotate(-7.5)"/>
+<use xlink:href="#near" transform="translate(412 259.8) rotate(-9.1)"/>
+<use xlink:href="#far" transform="translate(465 249.9) rotate(-11.8)"/>
+<use xlink:href="#far" transform="translate(518 237.8) rotate(-13.8)"/>
+<use xlink:href="#far" transform="translate(571 224.2) rotate(-15)"/>
+<use xlink:href="#far" transform="translate(623 209.9) rotate(-15.4)"/>
+<use xlink:href="#far" transform="translate(676 195.5) rotate(-14.9)"/>
+<use xlink:href="#far" transform="translate(728 182.2) rotate(-13.7)"/>
+<use xlink:href="#far" transform="translate(781 170.2) rotate(-11.6)"/>
+<use xlink:href="#far" transform="translate(835 160.4) rotate(-8.8)"/>
+<use xlink:href="#far" transform="translate(889 153.7) rotate(-5.4)"/>
+<use xlink:href="#far" transform="translate(943 150.3) rotate(-1.6)"/>
+<use xlink:href="#far" transform="translate(997 150) rotate(0)"/>
+<use xlink:href="#far" transform="translate(1051 150) rotate(0)"/>
+<use xlink:href="#far" transform="translate(1106 150) rotate(0)"/>
+<use xlink:href="#far" transform="translate(1160 150) rotate(0)"/>
+<use xlink:href="#far" transform="translate(1214 150) rotate(0)"/>
+  </g>
+  <use xlink:href="#block" transform="translate(347 279) rotate(-5)"/>
+  <use xlink:href="#block" transform="translate(821 136) rotate(-11)"/>
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <use xlink:href="#plan" stroke="#071924" stroke-width="13" opacity=".8"/>
+    <use xlink:href="#plan" stroke="#ffe385" stroke-width="6.5"/>
+  </g>
+  <path d="M1196 138L1224 150 1196 162 1201 150Z" fill="#ffe385"/>
+  <use xlink:href="#ego" x="98" y="271"/>
+  <path d="M140 139V126H406V139" fill="none" stroke="#53e7cb" stroke-width="2.3"/>
+  <path d="M420 388V401H1214V388" fill="none" stroke="#9fb4fc" stroke-width="2.3"/>
+  <g text-anchor="middle">
+    <text x="272" y="60" font-size="35" fill="#69f0d7" font-weight="700">Near field</text>
+    <text x="272" y="99" font-size="25" fill="#e1f4f8">10 layers × 30 samples</text>
+    <text x="934" y="335" font-size="35" fill="#b1c6ff" font-weight="700">Far field</text>
+    <text x="934" y="373" font-size="25" fill="#e1e9fa">15 layers × 13 samples</text>
+  </g>
+  <g fill="#e3edf8" font-size="22" font-weight="500">
+    <path d="M44 413h48" stroke="#ffe385" stroke-width="5" stroke-linecap="round"/>
+    <text x="105" y="420">Path</text>
+    <rect x="205" y="402" width="34" height="21" rx="3" fill="url(#hatch)" stroke="#ffb797" stroke-width="1.7"/>
+    <text x="252" y="420">Obstacle</text>
+  </g>
+</g>
+</svg>
